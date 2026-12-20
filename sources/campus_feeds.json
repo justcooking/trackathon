@@ -1,0 +1,138 @@
+{
+  "version": "1.0",
+  "description": "Configurable campus tech circuits, regional chapters, and hackathon portals across India with first-class South India & Kerala coverage.",
+  "feeds": [
+    {
+      "id": "luma-india-tech",
+      "name": "Luma India Tech & Hackathons",
+      "platform": "luma",
+      "url": "https://lu.ma/discover",
+      "region": "National",
+      "state": "Multiple",
+      "is_campus_circuit": false,
+      "fetch_mode": "playwright",
+      "keywords": ["hackathon", "buildathon", "india", "bengaluru", "kochi", "chennai", "hyderabad"]
+    },
+    {
+      "id": "konfhub-hackathons",
+      "name": "KonfHub Hackathons & Tech Fests",
+      "platform": "other",
+      "url": "https://konfhub.com/events?category=hackathon",
+      "region": "National",
+      "state": "Multiple",
+      "is_campus_circuit": true,
+      "fetch_mode": "playwright",
+      "keywords": ["hackathon", "buildathon", "code"]
+    },
+    {
+      "id": "tinkerhub-kerala",
+      "name": "TinkerHub Kerala Events",
+      "platform": "campus",
+      "url": "https://tinkerhub.org/events",
+      "region": "South India",
+      "state": "Kerala",
+      "is_campus_circuit": true,
+      "fetch_mode": "httpx",
+      "keywords": ["hackathon", "build", "make-a-ton", "tink-her-hack"]
+    },
+    {
+      "id": "iedc-kerala-summit",
+      "name": "Kerala Startup Mission / IEDC Portal",
+      "platform": "campus",
+      "url": "https://iedc.startupmission.in/events",
+      "region": "South India",
+      "state": "Kerala",
+      "is_campus_circuit": true,
+      "fetch_mode": "httpx",
+      "keywords": ["hackathon", "buildathon", "ideathon", "iedc"]
+    },
+    {
+      "id": "ieee-kerala-section",
+      "name": "IEEE Kerala Section Events",
+      "platform": "campus",
+      "url": "https://ieeekerala.org/events/",
+      "region": "South India",
+      "state": "Kerala",
+      "is_campus_circuit": true,
+      "fetch_mode": "httpx",
+      "keywords": ["hackathon", "hack", "build", "ieee"]
+    },
+    {
+      "id": "nit-calicut-tathva",
+      "name": "NIT Calicut - Tathva",
+      "platform": "campus",
+      "url": "https://tathva.org",
+      "region": "South India",
+      "state": "Kerala",
+      "is_campus_circuit": true,
+      "fetch_mode": "httpx",
+      "keywords": ["hackathon", "buildathon", "code"]
+    },
+    {
+      "id": "iiit-kottayam-dhruva",
+      "name": "IIIT Kottayam - Dhruva / Tech Events",
+      "platform": "campus",
+      "url": "https://www.iiitkottayam.ac.in",
+      "region": "South India",
+      "state": "Kerala",
+      "is_campus_circuit": true,
+      "fetch_mode": "httpx",
+      "keywords": ["hackathon", "dhruva", "ufuq", "buildathon"]
+    },
+    {
+      "id": "cusat-makeaton",
+      "name": "CUSAT Kochi - Make-a-Ton",
+      "platform": "campus",
+      "url": "https://makeaton.in",
+      "region": "South India",
+      "state": "Kerala",
+      "is_campus_circuit": true,
+      "fetch_mode": "httpx",
+      "keywords": ["make-a-ton", "hackathon", "cusat"]
+    },
+    {
+      "id": "iit-madras-shaastra",
+      "name": "IIT Madras - Shaastra",
+      "platform": "campus",
+      "url": "https://shaastra.org",
+      "region": "South India",
+      "state": "Tamil Nadu",
+      "is_campus_circuit": true,
+      "fetch_mode": "httpx",
+      "keywords": ["hackathon", "shaastra", "buildathon"]
+    },
+    {
+      "id": "nit-trichy-pragyan",
+      "name": "NIT Trichy - Pragyan",
+      "platform": "campus",
+      "url": "https://pragyan.org",
+      "region": "South India",
+      "state": "Tamil Nadu",
+      "is_campus_circuit": true,
+      "fetch_mode": "httpx",
+      "keywords": ["hackathon", "pragyan", "sangam"]
+    },
+    {
+      "id": "nit-surathkal-engineer",
+      "name": "NITK Surathkal - Engineer",
+      "platform": "campus",
+      "url": "https://engineer.nitk.ac.in",
+      "region": "South India",
+      "state": "Karnataka",
+      "is_campus_circuit": true,
+      "fetch_mode": "httpx",
+      "keywords": ["hackathon", "hackverse", "nitk"]
+    },
+    {
+      "id": "iiit-hyderabad-felicity",
+      "name": "IIIT Hyderabad - Felicity",
+      "platform": "campus",
+      "url": "https://felicity.iiit.ac.in",
+      "region": "South India",
+      "state": "Telangana",
+      "is_campus_circuit": true,
+      "fetch_mode": "httpx",
+      "keywords": ["hackathon", "megathon", "felicity"]
+    }
+  ]
+}

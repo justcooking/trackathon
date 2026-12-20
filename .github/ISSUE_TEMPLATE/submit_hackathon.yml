@@ -1,0 +1,67 @@
+name: Submit a Campus Hackathon
+description: Crowdsource a genuine software or hardware buildathon (NIT/IIIT/IIT, IEEE/IEDC, Kerala/South India, or national).
+title: "[Submission] "
+labels: ["hackathon-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit a **real engineering buildathon** (software, AI, systems, or hardware).
+        MCQ quizzes, webinars, HR case studies, and paid workshops are automatically rejected.
+  - type: input
+    id: title
+    attributes:
+      label: Hackathon Title
+      placeholder: e.g. Make-a-Ton 8.0
+    validations:
+      required: true
+  - type: input
+    id: organizer
+    attributes:
+      label: Organizer / College / Chapter
+      placeholder: e.g. CITTIC CUSAT / IEEE IIIT Kottayam
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Direct Registration URL (HTTPS)
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options:
+        - offline
+        - online
+        - hybrid
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: City & State (leave blank if purely online)
+      placeholder: e.g. Kochi, Kerala
+  - type: input
+    id: dates
+    attributes:
+      label: Registration Deadline & Event Dates (YYYY-MM-DD)
+      placeholder: "Deadline: 2027-01-15 | Event: 2027-01-24 to 2027-01-25"
+    validations:
+      required: true
+  - type: input
+    id: details
+    attributes:
+      label: Team Size, Entry Fee (₹), & Prize Pool (₹)
+      placeholder: "Team: 2-4 | Entry Fee: 0 | Prize Pool: 100000"
+    validations:
+      required: true
+  - type: checkboxes
+    id: verification
+    attributes:
+      label: Quality Gate Confirmation
+      options:
+        - label: This is a hands-on engineering buildathon (not an MCQ quiz, webinar, or business case study).
+          required: true
